@@ -1,6 +1,6 @@
 # Deploying to Azure App Service
 
-All seven services run in **one** App Service (Linux, Node 20), under PM2, in one
+All seven services run in **one** App Service (Linux, Node 26), under PM2, in one
 container. Only the gateway is reachable from outside; the services reach each
 other on `127.0.0.1`, exactly as they do locally.
 
@@ -20,13 +20,13 @@ internet ──443──> App Service ──PORT (8080)──> api-gateway
 | --- | --- |
 | `package.json` | `npm install` at the root also installs every service (`postinstall` runs `tools/installServices.mjs`). `npm start` runs `pm2-runtime start ecosystem.config.cjs`. |
 | `ecosystem.config.cjs` | Pins each service's port, gives the gateway Azure's `PORT`, maps prefixed App Settings to each service (below), and gives chat-service feed-service's ffmpeg binaries. |
-| `.github/workflows/azure-deploy.yml` | On every push to `main`, installs on Linux, zips, deploys. |
+| `.github/workflows/main_waves-backend-8dae7280.yml` | On every push to `main`, installs on Linux, zips, deploys. |
 
 ## 1. Create the App Service
 
 Azure Portal → **Create a resource → Web App**:
 
-- Publish: **Code** · Runtime stack: **Node 20 LTS** · OS: **Linux**
+- Publish: **Code** · Runtime stack: **Node 26** · OS: **Linux**
 - Plan: **B1 at least** (1.75 GB RAM). The seven services use about 700 MB together.
   Free F1 does not work: 1 GB RAM, 60 CPU-minutes a day, no Always On.
 

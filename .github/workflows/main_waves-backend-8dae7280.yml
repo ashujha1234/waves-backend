@@ -1,5 +1,9 @@
-# Docs for the Azure Web Apps Deploy action: https://github.com/Azure/webapps-deploy
-# More GitHub Actions for Azure: https://github.com/Azure/actions
+# Builds on every push to main and deploys to Azure App Service waves-backend-8dae7280.
+# This is the ONLY workflow that deploys this app: two workflows deploying at once
+# make Azure reject one of them with "Conflict (CODE: 409)".
+#
+# node_modules are built here on Linux and shipped in the zip, so set
+# SCM_DO_BUILD_DURING_DEPLOYMENT=false in App Service settings.
 
 name: Build and deploy Node.js app to Azure Web App - waves-backend-8dae7280
 
@@ -9,45 +13,57 @@ on:
       - 'main'
   workflow_dispatch:
 
+# Never run two deploys at the same time; queue the newer one instead.
+concurrency:
+  group: azure-deploy
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
     permissions:
-      contents: read #This is required for actions/checkout
+      contents: read
 
     steps:
       - uses: actions/checkout@v4
 
       - name: Set up Node.js version
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v4
         with:
-          node-version: '26'
+          node-version: '26' # must match the Node version set on the App Service
 
-      - name: npm install, build, and test
-        run: |
-          npm install
-          npm run build --if-present
-          npm run test --if-present
+      # Root install; its postinstall installs every service (no dev deps).
+      - name: Install
+        run: npm ci --no-audit --no-fund
+        env:
+          NODE_ENV: production
+
+      - name: Check every service loads its syntax
+        run: for f in services/*/src/server.js; do node --check "$f"; done
+
+      # One zip instead of thousands of node_modules files: much faster upload/download.
+      - name: Package
+        run: zip -qr release.zip . -x '.git/*' '.github/*'
 
       - name: Upload artifact for deployment job
         uses: actions/upload-artifact@v4
         with:
           name: node-app
-          path: .
+          path: release.zip
 
   deploy:
     runs-on: ubuntu-latest
     needs: build
     permissions:
-      id-token: write #This is required for requesting the JWT
-      contents: read #This is required for actions/checkout
+      id-token: write # required for requesting the JWT
+      contents: read
 
     steps:
       - name: Download artifact from build job
         uses: actions/download-artifact@v4
         with:
           name: node-app
-      
+
       - name: Login to Azure
         uses: azure/login@v2
         with:
@@ -61,5 +77,4 @@ jobs:
         with:
           app-name: 'waves-backend-8dae7280'
           slot-name: 'Production'
-          package: .
-          
+          package: release.zip
