@@ -37,3 +37,4 @@ azure-appsettings.json
 
 # Kept locally only.
 /README.md
+azure-env-upload.json
