@@ -52,6 +52,7 @@ There are no `.env` files on Azure. Every App Setting reaches **every** service,
   prefix for that service only. Prefixes: `GATEWAY`, `AUTH`, `USER`, `HOTSPOT`, `FEED`,
   `NOTIFY`, `CHAT`.
 - **Never set `PORT`**: Azure sets it for the gateway; the others are pinned.
+- **The `*_SERVICE_URL` defaults are fine**, except `HOTSPOT__NOTIFICATION_SERVICE_URL` (see below).
 
 What each variable means is in each service's `.env.example`.
 
@@ -90,7 +91,7 @@ deploy, so uploads stored locally would disappear. Move existing uploads with
 | `NOTIFY__APNS_*` | iOS push, optional |
 | `CHAT__AGORA_APP_ID`, `CHAT__AGORA_APP_CERTIFICATE` | calls |
 
-The `*_SERVICE_URL` settings need nothing: the defaults already point at `127.0.0.1`.
+The `*_SERVICE_URL` settings default to `127.0.0.1`, with one exception: **hotspot-service refuses to start in production unless `HOTSPOT__NOTIFICATION_SERVICE_URL=http://127.0.0.1:4005` is set explicitly.**
 
 Production must **not** have `AUTH__PHONE_DEV_BYPASS` or `AUTH__OTP_DEBUG_EXPOSE` turned on.
 
