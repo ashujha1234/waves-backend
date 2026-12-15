@@ -6,7 +6,7 @@
   "description": "Chum backend — seven services behind one gateway. `npm install` at the root installs every service; `npm start` runs them all under PM2.",
   "scripts": {
     "postinstall": "node tools/installServices.mjs",
-    "start": "pm2-runtime start ecosystem.config.cjs",
+    "start": "node node_modules/pm2/bin/pm2-runtime start ecosystem.config.cjs",
     "dev": "node dev.mjs",
     "seed:demo": "node tools/seedDemo.mjs",
     "seed:showcase": "node tools/seedShowcase.mjs",
