@@ -31,3 +31,9 @@ tools/demo-media/
 
 # Scratch scripts.
 tk.*.mjs
+
+# Filled-in App Settings with real secrets. Never commit.
+azure-appsettings.json
+
+# Kept locally only.
+/README.md

@@ -27,7 +27,8 @@ internet ──443──> App Service ──PORT (8080)──> api-gateway
 Azure Portal → **Create a resource → Web App**:
 
 - Publish: **Code** · Runtime stack: **Node 20 LTS** · OS: **Linux**
-- Plan: **B2 or P1v3 at least**. Seven Node processes need over 2 GB RAM; B1 runs out of memory.
+- Plan: **B1 at least** (1.75 GB RAM). The seven services use about 700 MB together.
+  Free F1 does not work: 1 GB RAM, 60 CPU-minutes a day, no Always On.
 
 Then, in the app:
 
@@ -67,7 +68,7 @@ What each variable means is in each service's `.env.example`.
 | `PUBLIC_BASE_URL` | `https://<your-domain>` (upload links, QR payloads, entry passes) |
 | `STORAGE_DRIVER` | `azure` |
 | `AZURE_STORAGE_CONNECTION_STRING` | Storage account → Access keys |
-| `AZURE_PUBLIC_CONTAINER`, `AZURE_PRIVATE_CONTAINER`, `AZURE_PUBLIC_URL` | see user-service `.env.example` |
+| `AZURE_PUBLIC_CONTAINER`, `AZURE_PRIVATE_CONTAINER`, `AZURE_PUBLIC_URL` | **do not set** — container names differ per service (`user-public`, `feed-media`, `chat-media`, `hotspot-media`…) and the code defaults are right |
 | `RAZORPAY_WEBHOOK_SECRET` | used by gateway and hotspot-service |
 
 Use `STORAGE_DRIVER=azure`. The container's local disk is wiped on every restart and
