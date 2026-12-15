@@ -1,0 +1,33 @@
+node_modules/
+.env
+.env.local
+
+# Uploaded files, including identity documents. These must never be committed.
+uploads/
+*.log
+npm-debug.log*
+coverage/
+dist/
+.DS_Store
+.idea/
+.vscode/
+
+# Machine-specific fixture ids, written by `npm run seed:demo`. Every developer
+# generates their own against their own database.
+tools/fixtures.json
+
+# Built by `npm run zip` for handing to the app team.
+waves-backend-*.zip
+
+# Firebase / APNs keys. Never commit.
+secrets/
+.env.*
+!.env.example
+
+# Machine-specific seed output.
+tools/nearby-fixtures.json
+tools/showcase-fixtures.json
+tools/demo-media/
+
+# Scratch scripts.
+tk.*.mjs

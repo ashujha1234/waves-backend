@@ -1,0 +1,26 @@
+{
+  "name": "waves-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Chum backend — seven services behind one gateway. `npm install` at the root installs every service; `npm start` runs them all under PM2.",
+  "scripts": {
+    "postinstall": "node tools/installServices.mjs",
+    "start": "pm2-runtime start ecosystem.config.cjs",
+    "dev": "node dev.mjs",
+    "seed:demo": "node tools/seedDemo.mjs",
+    "seed:showcase": "node tools/seedShowcase.mjs",
+    "backfill:media": "node tools/backfillMedia.mjs",
+    "media:fetch": "node tools/fetchDemoMedia.mjs",
+    "smoke": "node tools/smoke.mjs",
+    "zip": "node tools/makeZip.mjs",
+    "zip:env": "node tools/makeZip.mjs --with-env",
+    "storage:migrate": "node tools/migrateUploadsToAzure.mjs"
+  },
+  "dependencies": {
+    "pm2": "^5.4.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

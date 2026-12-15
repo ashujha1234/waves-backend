@@ -1,0 +1,10 @@
+import { tokenFor } from './token.mjs';
+const CHAT = process.argv[2]; process.chdir(CHAT);
+const { env } = await import(`file:///${CHAT}/src/config/env.js`);
+const jwt = (await import(`file:///${CHAT}/node_modules/jsonwebtoken/index.js`)).default;
+await (await import('./ready.mjs')).waitForChat();
+const tok = (id) => tokenFor(id, () => jwt.sign({ sub: id, role: 'user' }, env.jwt.accessSecret, { issuer: env.jwt.issuer, expiresIn: '5m' }));
+const go = async (from, label) => { const r = await fetch('http://localhost:3000/api/v1/conversations/direct', { method: 'POST', headers: { authorization: 'Bearer ' + tok(from), 'content-type': 'application/json' }, body: JSON.stringify({ userId: '6a8d451e37f8e007838d33b7' }) }); const b = await r.json(); console.log(label.padEnd(34), r.status, b.code, JSON.stringify(b.details)); };
+await go('6a9bb05905b6fd041a733a87', 'stranger -> A (nobody)');
+await go('6a8be6bdf1ccd3e78eadcb61', 'connection -> A (nobody)');
+process.exit(0);

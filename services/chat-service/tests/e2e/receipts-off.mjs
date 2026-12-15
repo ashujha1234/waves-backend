@@ -1,0 +1,26 @@
+import { tokenFor } from './token.mjs';
+import { io } from 'socket.io-client';
+const CHAT = process.argv[2]; process.chdir(CHAT);
+const { env } = await import(`file:///${CHAT}/src/config/env.js`);
+const jwt = (await import(`file:///${CHAT}/node_modules/jsonwebtoken/index.js`)).default;
+await (await import('./ready.mjs')).waitForChat();
+const tok = (id) => tokenFor(id, () => jwt.sign({ sub: id, role: 'user' }, env.jwt.accessSecret, { issuer: env.jwt.issuer, expiresIn: '10m' }));
+const A = '6a8d451e37f8e007838d33b7', AJ = '6a8be6bdf1ccd3e78eadcb61';
+const call = async (m, p, id, b) => { const r = await fetch('http://localhost:3000/api/v1' + p, { method: m, headers: { authorization: 'Bearer ' + tok(id), 'content-type': 'application/json' }, body: b && JSON.stringify(b) }); return { status: r.status, body: await r.json() }; };
+const before = (await call('GET', '/users/me/privacy', AJ)).body.data;
+console.log('Ajeet privacy before', JSON.stringify(before));
+console.log('set readReceipts false', (await call('PATCH', '/users/me/privacy', AJ, { readReceipts: false })).status);
+await new Promise((r) => setTimeout(r, 31000)); // chat-service privacy cache is 30 s
+const cid = (await call('GET', '/conversations', A)).body.data.conversations.find((c) => c.peer?.userId === AJ).id;
+const sA = io('http://localhost:3000', { path: '/chat-socket', auth: { token: tok(A) }, transports: ['websocket'], reconnection: false });
+const got = []; sA.on('receipt.read', (p) => got.push(p));
+await new Promise((r) => sA.on('connected', r));
+const sent = await call('POST', `/conversations/${cid}/messages`, A, { text: 'receipts-off test' });
+console.log('A sends', sent.status, sent.body.data.status);
+await call('POST', `/conversations/${cid}/read`, AJ, {});
+await new Promise((r) => setTimeout(r, 800));
+console.log('A got receipt.read (expect none)', JSON.stringify(got));
+const page = await call('GET', `/conversations/${cid}/messages?limit=1`, A);
+console.log('A status (expect delivered)', page.body.data.messages[0].status, 'readUpTo', page.body.data.receipts.readUpTo);
+console.log('restore readReceipts', (await call('PATCH', '/users/me/privacy', AJ, { readReceipts: before.readReceipts ?? true })).status, JSON.stringify((await call('GET', '/users/me/privacy', AJ)).body.data.readReceipts));
+sA.close(); process.exit(0);

@@ -1,0 +1,1886 @@
+{
+  "ai-ml": [
+    {
+      "slug": "dataset",
+      "label": "Dataset",
+      "optional": false
+    },
+    {
+      "slug": "gpu",
+      "label": "GPU",
+      "optional": true
+    },
+    {
+      "slug": "high-performance-computer",
+      "label": "High-performance computer",
+      "optional": false
+    },
+    {
+      "slug": "python-ml-framework-knowledge",
+      "label": "Python/ML framework knowledge",
+      "optional": false
+    }
+  ],
+  "archery": [
+    {
+      "slug": "arm-guard",
+      "label": "Arm guard",
+      "optional": false
+    },
+    {
+      "slug": "arrows",
+      "label": "Arrows",
+      "optional": false
+    },
+    {
+      "slug": "bow",
+      "label": "Bow",
+      "optional": false
+    },
+    {
+      "slug": "target-range",
+      "label": "Target range",
+      "optional": false
+    }
+  ],
+  "art-class": [
+    {
+      "slug": "art-supplies",
+      "label": "Art supplies",
+      "optional": false
+    },
+    {
+      "slug": "canvas-paper",
+      "label": "Canvas/paper",
+      "optional": false
+    },
+    {
+      "slug": "instruction-materials",
+      "label": "Instruction materials",
+      "optional": false
+    },
+    {
+      "slug": "paints-markers",
+      "label": "Paints/markers",
+      "optional": false
+    }
+  ],
+  "athletics": [
+    {
+      "slug": "timing-device",
+      "label": "Timing device",
+      "optional": false
+    },
+    {
+      "slug": "track-shoes",
+      "label": "Track shoes",
+      "optional": false
+    },
+    {
+      "slug": "athletic-uniform",
+      "label": "Athletic uniform",
+      "optional": false
+    },
+    {
+      "slug": "starting-blocks-for-sprints",
+      "label": "Starting blocks (for sprints)",
+      "optional": false
+    }
+  ],
+  "badminton": [
+    {
+      "slug": "badminton-racket",
+      "label": "Badminton racket",
+      "optional": false
+    },
+    {
+      "slug": "badminton-shoes",
+      "label": "Badminton shoes",
+      "optional": false
+    },
+    {
+      "slug": "energy-drink",
+      "label": "Energy drink",
+      "optional": false
+    },
+    {
+      "slug": "shuttlecock",
+      "label": "Shuttlecock",
+      "optional": false
+    }
+  ],
+  "baking": [
+    {
+      "slug": "baking-knowledge",
+      "label": "Baking knowledge",
+      "optional": false
+    },
+    {
+      "slug": "baking-tools",
+      "label": "Baking tools",
+      "optional": false
+    },
+    {
+      "slug": "ingredients-pre-assigned",
+      "label": "Ingredients (pre-assigned)",
+      "optional": false
+    },
+    {
+      "slug": "utensils",
+      "label": "Utensils",
+      "optional": false
+    }
+  ],
+  "band-practice": [
+    {
+      "slug": "amplifiers",
+      "label": "Amplifiers",
+      "optional": false
+    },
+    {
+      "slug": "instruments-full-band-setup",
+      "label": "Instruments (full band setup)",
+      "optional": false
+    },
+    {
+      "slug": "microphone",
+      "label": "Microphone",
+      "optional": false
+    },
+    {
+      "slug": "sheet-music-chords",
+      "label": "Sheet music/chords",
+      "optional": false
+    }
+  ],
+  "baseball": [
+    {
+      "slug": "baseball-glove",
+      "label": "Baseball glove",
+      "optional": false
+    },
+    {
+      "slug": "baseball-helmet",
+      "label": "Baseball helmet",
+      "optional": false
+    },
+    {
+      "slug": "baseball-shoes",
+      "label": "Baseball shoes",
+      "optional": false
+    },
+    {
+      "slug": "baseball",
+      "label": "Baseball",
+      "optional": false
+    }
+  ],
+  "basketball": [
+    {
+      "slug": "basket-ball-shoes",
+      "label": "Basket ball shoes",
+      "optional": false
+    },
+    {
+      "slug": "basket-ball",
+      "label": "Basket ball",
+      "optional": false
+    },
+    {
+      "slug": "jersey",
+      "label": "Jersey",
+      "optional": false
+    },
+    {
+      "slug": "water-bottle",
+      "label": "Water bottle",
+      "optional": false
+    }
+  ],
+  "bbq": [
+    {
+      "slug": "bbq-grill",
+      "label": "BBQ grill",
+      "optional": false
+    },
+    {
+      "slug": "cooler-for-drinks",
+      "label": "Cooler for drinks",
+      "optional": false
+    },
+    {
+      "slug": "meat-vegetables",
+      "label": "Meat/vegetables",
+      "optional": false
+    },
+    {
+      "slug": "utensils",
+      "label": "Utensils",
+      "optional": false
+    }
+  ],
+  "blockchain": [
+    {
+      "slug": "blockchain-knowledge",
+      "label": "Blockchain knowledge",
+      "optional": false
+    },
+    {
+      "slug": "computer",
+      "label": "Computer",
+      "optional": false
+    },
+    {
+      "slug": "crypto-wallet",
+      "label": "Crypto wallet",
+      "optional": false
+    },
+    {
+      "slug": "network-access",
+      "label": "Network access",
+      "optional": false
+    }
+  ],
+  "board-games": [
+    {
+      "slug": "board-game-collection",
+      "label": "Board game collection",
+      "optional": false
+    },
+    {
+      "slug": "game-knowledge",
+      "label": "Game knowledge",
+      "optional": false
+    },
+    {
+      "slug": "player-group-2-8",
+      "label": "Player group (2-8)",
+      "optional": false
+    },
+    {
+      "slug": "time-availability",
+      "label": "Time availability",
+      "optional": false
+    }
+  ],
+  "book-club": [
+    {
+      "slug": "coffee-beverages",
+      "label": "Coffee/beverages",
+      "optional": false
+    },
+    {
+      "slug": "notes-discussion-points",
+      "label": "Notes/discussion points",
+      "optional": false
+    },
+    {
+      "slug": "reading-comprehension",
+      "label": "Reading comprehension",
+      "optional": false
+    },
+    {
+      "slug": "required-book",
+      "label": "Required book",
+      "optional": false
+    }
+  ],
+  "boxing": [
+    {
+      "slug": "boxing-gloves",
+      "label": "Boxing gloves",
+      "optional": false
+    },
+    {
+      "slug": "boxing-shorts",
+      "label": "Boxing shorts",
+      "optional": false
+    },
+    {
+      "slug": "hand-wrap",
+      "label": "Hand wrap",
+      "optional": false
+    },
+    {
+      "slug": "headgear",
+      "label": "Headgear",
+      "optional": false
+    }
+  ],
+  "camping": [
+    {
+      "slug": "flashlight",
+      "label": "Flashlight",
+      "optional": false
+    },
+    {
+      "slug": "navigation-tools",
+      "label": "Navigation tools",
+      "optional": false
+    },
+    {
+      "slug": "sleeping-bag",
+      "label": "Sleeping bag",
+      "optional": false
+    },
+    {
+      "slug": "tent",
+      "label": "Tent",
+      "optional": false
+    }
+  ],
+  "card-games": [
+    {
+      "slug": "card-game-deck",
+      "label": "Card game deck",
+      "optional": false
+    },
+    {
+      "slug": "game-rules-knowledge",
+      "label": "Game rules knowledge",
+      "optional": false
+    },
+    {
+      "slug": "table-space",
+      "label": "Table space",
+      "optional": false
+    },
+    {
+      "slug": "time-availability",
+      "label": "Time availability",
+      "optional": false
+    }
+  ],
+  "carrom": [
+    {
+      "slug": "carrom-board",
+      "label": "Carrom board",
+      "optional": false
+    },
+    {
+      "slug": "queen-piece",
+      "label": "Queen piece",
+      "optional": false
+    },
+    {
+      "slug": "striker",
+      "label": "Striker",
+      "optional": false
+    },
+    {
+      "slug": "carrom-men-coins",
+      "label": "Carrom men (coins)",
+      "optional": false
+    }
+  ],
+  "chess": [
+    {
+      "slug": "strategic-thinking",
+      "label": "Strategic thinking",
+      "optional": false
+    },
+    {
+      "slug": "chess-board",
+      "label": "Chess board",
+      "optional": false
+    },
+    {
+      "slug": "chess-clock",
+      "label": "Chess clock",
+      "optional": false
+    },
+    {
+      "slug": "chess-pieces",
+      "label": "Chess pieces",
+      "optional": false
+    }
+  ],
+  "classical": [
+    {
+      "slug": "classical-instrument",
+      "label": "Classical instrument",
+      "optional": false
+    },
+    {
+      "slug": "formal-attire",
+      "label": "Formal attire",
+      "optional": false
+    },
+    {
+      "slug": "music-theory-knowledge",
+      "label": "Music theory knowledge",
+      "optional": false
+    },
+    {
+      "slug": "sheet-music",
+      "label": "Sheet music",
+      "optional": false
+    }
+  ],
+  "coding": [
+    {
+      "slug": "code-editor-ide",
+      "label": "Code editor/IDE",
+      "optional": false
+    },
+    {
+      "slug": "computer-laptop",
+      "label": "Computer/Laptop",
+      "optional": false
+    },
+    {
+      "slug": "internet-connection",
+      "label": "Internet connection",
+      "optional": false
+    },
+    {
+      "slug": "programming-language-knowledge",
+      "label": "Programming language knowledge",
+      "optional": false
+    }
+  ],
+  "coffee-meet": [
+    {
+      "slug": "coffee-location",
+      "label": "Coffee location",
+      "optional": false
+    },
+    {
+      "slug": "contact-info",
+      "label": "Contact info",
+      "optional": false
+    },
+    {
+      "slug": "conversation-topics",
+      "label": "Conversation topics",
+      "optional": false
+    },
+    {
+      "slug": "payment-method",
+      "label": "Payment method",
+      "optional": false
+    }
+  ],
+  "concerts": [
+    {
+      "slug": "sound-system",
+      "label": "Sound system",
+      "optional": false
+    },
+    {
+      "slug": "stage-equipment",
+      "label": "Stage equipment",
+      "optional": false
+    },
+    {
+      "slug": "ticketing-system",
+      "label": "Ticketing system",
+      "optional": false
+    },
+    {
+      "slug": "venue",
+      "label": "Venue",
+      "optional": false
+    }
+  ],
+  "console": [
+    {
+      "slug": "controller",
+      "label": "Controller",
+      "optional": false
+    },
+    {
+      "slug": "game-titles",
+      "label": "Game titles",
+      "optional": false
+    },
+    {
+      "slug": "gaming-console-ps5-xbox",
+      "label": "Gaming console (PS5/Xbox)",
+      "optional": false
+    },
+    {
+      "slug": "tv-monitor",
+      "label": "TV/monitor",
+      "optional": false
+    }
+  ],
+  "cooking-class": [
+    {
+      "slug": "apron",
+      "label": "Apron",
+      "optional": false
+    },
+    {
+      "slug": "basic-cooking-knowledge",
+      "label": "Basic cooking knowledge",
+      "optional": false
+    },
+    {
+      "slug": "cooking-equipment",
+      "label": "Cooking equipment",
+      "optional": false
+    },
+    {
+      "slug": "ingredients-pre-assigned",
+      "label": "Ingredients (pre-assigned)",
+      "optional": false
+    }
+  ],
+  "cricket": [
+    {
+      "slug": "cricket-bat",
+      "label": "Cricket bat",
+      "optional": false
+    },
+    {
+      "slug": "cricket-shoes",
+      "label": "Cricket shoes",
+      "optional": false
+    },
+    {
+      "slug": "protective-gear",
+      "label": "Protective gear",
+      "optional": false
+    },
+    {
+      "slug": "water-bottle",
+      "label": "Water bottle",
+      "optional": false
+    }
+  ],
+  "cycling": [
+    {
+      "slug": "bicycle",
+      "label": "Bicycle",
+      "optional": false
+    },
+    {
+      "slug": "lights-reflectors",
+      "label": "Lights/reflectors",
+      "optional": false
+    },
+    {
+      "slug": "cycling-shoes",
+      "label": "Cycling shoes",
+      "optional": false
+    },
+    {
+      "slug": "helmet",
+      "label": "Helmet",
+      "optional": false
+    }
+  ],
+  "design": [
+    {
+      "slug": "computer",
+      "label": "Computer",
+      "optional": false
+    },
+    {
+      "slug": "design-principles-knowledge",
+      "label": "Design principles knowledge",
+      "optional": false
+    },
+    {
+      "slug": "design-software-figma-adobe",
+      "label": "Design software (Figma/Adobe)",
+      "optional": false
+    },
+    {
+      "slug": "mouse-pen-tablet",
+      "label": "Mouse/pen tablet",
+      "optional": false
+    }
+  ],
+  "discus": [
+    {
+      "slug": "discus",
+      "label": "Discus",
+      "optional": false
+    },
+    {
+      "slug": "throwing-technique",
+      "label": "Throwing technique",
+      "optional": false
+    },
+    {
+      "slug": "athletic-shoes",
+      "label": "Athletic shoes",
+      "optional": false
+    },
+    {
+      "slug": "throwing-circle",
+      "label": "Throwing circle",
+      "optional": false
+    }
+  ],
+  "dj-night": [
+    {
+      "slug": "dj-turntables-equipment",
+      "label": "DJ turntables/equipment",
+      "optional": false
+    },
+    {
+      "slug": "headphones",
+      "label": "Headphones",
+      "optional": false
+    },
+    {
+      "slug": "laptop-with-music-software",
+      "label": "Laptop with music software",
+      "optional": false
+    },
+    {
+      "slug": "speakers-mixer",
+      "label": "Speakers & mixer",
+      "optional": false
+    }
+  ],
+  "dodgeball": [
+    {
+      "slug": "dodgeballs",
+      "label": "Dodgeballs",
+      "optional": false
+    },
+    {
+      "slug": "jersey-team-attire",
+      "label": "Jersey/team attire",
+      "optional": false
+    },
+    {
+      "slug": "reflexes-agility",
+      "label": "Reflexes & agility",
+      "optional": false
+    },
+    {
+      "slug": "athletic-shoes",
+      "label": "Athletic shoes",
+      "optional": false
+    }
+  ],
+  "fencing": [
+    {
+      "slug": "fencing-sword",
+      "label": "Fencing sword",
+      "optional": false
+    },
+    {
+      "slug": "mask-and-helmet",
+      "label": "Mask and helmet",
+      "optional": false
+    },
+    {
+      "slug": "fencing-shoes",
+      "label": "Fencing shoes",
+      "optional": false
+    },
+    {
+      "slug": "fencing-suit",
+      "label": "Fencing suit",
+      "optional": false
+    }
+  ],
+  "fishing": [
+    {
+      "slug": "cooler-for-catch",
+      "label": "Cooler for catch",
+      "optional": false
+    },
+    {
+      "slug": "fishing-hooks-bait",
+      "label": "Fishing hooks/bait",
+      "optional": false
+    },
+    {
+      "slug": "fishing-rod",
+      "label": "Fishing rod",
+      "optional": false
+    },
+    {
+      "slug": "gloves",
+      "label": "Gloves",
+      "optional": false
+    }
+  ],
+  "food-tour": [
+    {
+      "slug": "camera-phone",
+      "label": "Camera/phone",
+      "optional": false
+    },
+    {
+      "slug": "comfortable-walking-shoes",
+      "label": "Comfortable walking shoes",
+      "optional": false
+    },
+    {
+      "slug": "food-knowledge-interest",
+      "label": "Food knowledge interest",
+      "optional": false
+    },
+    {
+      "slug": "payment-method",
+      "label": "Payment method",
+      "optional": false
+    }
+  ],
+  "football": [
+    {
+      "slug": "football-shoes",
+      "label": "Football shoes",
+      "optional": false
+    },
+    {
+      "slug": "football",
+      "label": "Football",
+      "optional": false
+    },
+    {
+      "slug": "gloves",
+      "label": "Gloves",
+      "optional": true
+    },
+    {
+      "slug": "shin-guards",
+      "label": "Shin guards",
+      "optional": false
+    }
+  ],
+  "frisbee": [
+    {
+      "slug": "frisbee-disc",
+      "label": "Frisbee disc",
+      "optional": false
+    },
+    {
+      "slug": "jersey",
+      "label": "Jersey",
+      "optional": false
+    },
+    {
+      "slug": "throwing-accuracy",
+      "label": "Throwing accuracy",
+      "optional": false
+    },
+    {
+      "slug": "athletic-shoes",
+      "label": "Athletic shoes",
+      "optional": false
+    }
+  ],
+  "gaming-dev": [
+    {
+      "slug": "asset-library",
+      "label": "Asset library",
+      "optional": false
+    },
+    {
+      "slug": "computer",
+      "label": "Computer",
+      "optional": false
+    },
+    {
+      "slug": "game-engine-unity-unreal",
+      "label": "Game engine (Unity/Unreal)",
+      "optional": false
+    },
+    {
+      "slug": "programming-knowledge",
+      "label": "Programming knowledge",
+      "optional": false
+    }
+  ],
+  "game-night": [
+    {
+      "slug": "beverages",
+      "label": "Beverages",
+      "optional": false
+    },
+    {
+      "slug": "board-games-card-games",
+      "label": "Board games/card games",
+      "optional": false
+    },
+    {
+      "slug": "game-knowledge",
+      "label": "Game knowledge",
+      "optional": false
+    },
+    {
+      "slug": "snacks",
+      "label": "Snacks",
+      "optional": false
+    }
+  ],
+  "golf": [
+    {
+      "slug": "golf-clubs-set",
+      "label": "Golf clubs (set)",
+      "optional": false
+    },
+    {
+      "slug": "golf-attire",
+      "label": "Golf attire",
+      "optional": false
+    },
+    {
+      "slug": "golf-bag",
+      "label": "Golf bag",
+      "optional": false
+    },
+    {
+      "slug": "golf-balls",
+      "label": "Golf balls",
+      "optional": false
+    }
+  ],
+  "gymnastics": [
+    {
+      "slug": "balance-beam",
+      "label": "Balance beam",
+      "optional": false
+    },
+    {
+      "slug": "gymnastics-uniform",
+      "label": "Gymnastics uniform",
+      "optional": false
+    },
+    {
+      "slug": "mat",
+      "label": "Mat",
+      "optional": false
+    },
+    {
+      "slug": "strength",
+      "label": "Strength",
+      "optional": false
+    }
+  ],
+  "hackathon": [
+    {
+      "slug": "coding-knowledge",
+      "label": "Coding knowledge",
+      "optional": false
+    },
+    {
+      "slug": "github-account",
+      "label": "GitHub account",
+      "optional": false
+    },
+    {
+      "slug": "laptop-computer",
+      "label": "Laptop/Computer",
+      "optional": false
+    },
+    {
+      "slug": "power-supply-internet",
+      "label": "Power supply & internet",
+      "optional": false
+    }
+  ],
+  "handball": [
+    {
+      "slug": "gloves",
+      "label": "Gloves",
+      "optional": true
+    },
+    {
+      "slug": "handball",
+      "label": "Handball",
+      "optional": false
+    },
+    {
+      "slug": "jersey",
+      "label": "Jersey",
+      "optional": false
+    },
+    {
+      "slug": "shoes",
+      "label": "Shoes",
+      "optional": false
+    }
+  ],
+  "high-jump": [
+    {
+      "slug": "high-jump-shoes",
+      "label": "High jump shoes",
+      "optional": false
+    },
+    {
+      "slug": "high-jump-bar",
+      "label": "High jump bar",
+      "optional": false
+    },
+    {
+      "slug": "mat-landing-area",
+      "label": "Mat/landing area",
+      "optional": false
+    },
+    {
+      "slug": "explosive-power",
+      "label": "Explosive power",
+      "optional": false
+    }
+  ],
+  "hiking": [
+    {
+      "slug": "backpack",
+      "label": "Backpack",
+      "optional": false
+    },
+    {
+      "slug": "hiking-boots",
+      "label": "Hiking boots",
+      "optional": false
+    },
+    {
+      "slug": "map-gps-device",
+      "label": "Map/GPS device",
+      "optional": false
+    },
+    {
+      "slug": "water-bottle",
+      "label": "Water bottle",
+      "optional": false
+    }
+  ],
+  "hockey": [
+    {
+      "slug": "hockey-ball",
+      "label": "Hockey ball",
+      "optional": false
+    },
+    {
+      "slug": "hockey-shoes",
+      "label": "Hockey shoes",
+      "optional": false
+    },
+    {
+      "slug": "hockey-stick",
+      "label": "Hockey stick",
+      "optional": false
+    },
+    {
+      "slug": "protective-gear",
+      "label": "Protective gear",
+      "optional": false
+    }
+  ],
+  "jam-session": [
+    {
+      "slug": "amplifier",
+      "label": "Amplifier",
+      "optional": false
+    },
+    {
+      "slug": "instrument-guitar-bass-drums",
+      "label": "Instrument (Guitar/Bass/Drums)",
+      "optional": false
+    },
+    {
+      "slug": "microphone",
+      "label": "Microphone",
+      "optional": false
+    },
+    {
+      "slug": "musical-knowledge",
+      "label": "Musical knowledge",
+      "optional": false
+    }
+  ],
+  "javelin": [
+    {
+      "slug": "javelin",
+      "label": "Javelin",
+      "optional": false
+    },
+    {
+      "slug": "arm-strength",
+      "label": "Arm strength",
+      "optional": false
+    },
+    {
+      "slug": "throwing-shoes",
+      "label": "Throwing shoes",
+      "optional": false
+    },
+    {
+      "slug": "throwing-runway",
+      "label": "Throwing runway",
+      "optional": false
+    }
+  ],
+  "kabaddi": [
+    {
+      "slug": "protector",
+      "label": "Protector",
+      "optional": false
+    },
+    {
+      "slug": "jersey",
+      "label": "Jersey",
+      "optional": false
+    },
+    {
+      "slug": "shoes",
+      "label": "Shoes",
+      "optional": false
+    }
+  ],
+  "karaoke": [
+    {
+      "slug": "karaoke-machine",
+      "label": "Karaoke machine",
+      "optional": false
+    },
+    {
+      "slug": "microphone",
+      "label": "Microphone",
+      "optional": false
+    },
+    {
+      "slug": "song-list",
+      "label": "Song list",
+      "optional": false
+    },
+    {
+      "slug": "sound-system",
+      "label": "Sound system",
+      "optional": false
+    }
+  ],
+  "kayaking": [
+    {
+      "slug": "gloves",
+      "label": "Gloves",
+      "optional": true
+    },
+    {
+      "slug": "kayak",
+      "label": "Kayak",
+      "optional": false
+    },
+    {
+      "slug": "life-jacket",
+      "label": "Life jacket",
+      "optional": false
+    },
+    {
+      "slug": "paddle-oar",
+      "label": "Paddle/oar",
+      "optional": false
+    }
+  ],
+  "kho-kho": [
+    {
+      "slug": "jersey",
+      "label": "Jersey",
+      "optional": false
+    },
+    {
+      "slug": "leg-bands",
+      "label": "Leg bands",
+      "optional": false
+    },
+    {
+      "slug": "shoes",
+      "label": "Shoes",
+      "optional": false
+    }
+  ],
+  "lacrosse": [
+    {
+      "slug": "lacrosse-stick",
+      "label": "Lacrosse stick",
+      "optional": false
+    },
+    {
+      "slug": "jersey",
+      "label": "Jersey",
+      "optional": false
+    },
+    {
+      "slug": "protective-gear",
+      "label": "Protective gear",
+      "optional": false
+    },
+    {
+      "slug": "lacrosse-ball",
+      "label": "Lacrosse ball",
+      "optional": false
+    }
+  ],
+  "long-jump": [
+    {
+      "slug": "sand-pit",
+      "label": "Sand pit",
+      "optional": false
+    },
+    {
+      "slug": "leg-strength",
+      "label": "Leg strength",
+      "optional": false
+    },
+    {
+      "slug": "long-jump-shoes",
+      "label": "Long jump shoes",
+      "optional": false
+    },
+    {
+      "slug": "runway",
+      "label": "Runway",
+      "optional": false
+    }
+  ],
+  "martial-arts": [
+    {
+      "slug": "belt",
+      "label": "Belt",
+      "optional": false
+    },
+    {
+      "slug": "martial-art-uniform",
+      "label": "Martial art uniform",
+      "optional": false
+    },
+    {
+      "slug": "protective-pads",
+      "label": "Protective pads",
+      "optional": false
+    },
+    {
+      "slug": "martial-art-shoes",
+      "label": "Martial art shoes",
+      "optional": false
+    }
+  ],
+  "mobile-dev": [
+    {
+      "slug": "computer-with-sdk",
+      "label": "Computer with SDK",
+      "optional": false
+    },
+    {
+      "slug": "development-tools-installed",
+      "label": "Development tools installed",
+      "optional": false
+    },
+    {
+      "slug": "mobile-programming-knowledge",
+      "label": "Mobile programming knowledge",
+      "optional": false
+    },
+    {
+      "slug": "smartphone-android-ios",
+      "label": "Smartphone (Android/iOS)",
+      "optional": false
+    }
+  ],
+  "movie-night": [
+    {
+      "slug": "movie-selection",
+      "label": "Movie selection",
+      "optional": false
+    },
+    {
+      "slug": "projector-screen",
+      "label": "Projector/screen",
+      "optional": false
+    },
+    {
+      "slug": "snacks",
+      "label": "Snacks",
+      "optional": false
+    },
+    {
+      "slug": "sound-system",
+      "label": "Sound system",
+      "optional": false
+    }
+  ],
+  "networking": [
+    {
+      "slug": "business-cards",
+      "label": "Business cards",
+      "optional": false
+    },
+    {
+      "slug": "contact-info-ready",
+      "label": "Contact info ready",
+      "optional": false
+    },
+    {
+      "slug": "conversation-skills",
+      "label": "Conversation skills",
+      "optional": false
+    },
+    {
+      "slug": "professional-attire",
+      "label": "Professional attire",
+      "optional": false
+    }
+  ],
+  "open-mic": [
+    {
+      "slug": "confidence",
+      "label": "Confidence",
+      "optional": false
+    },
+    {
+      "slug": "instrument",
+      "label": "Instrument",
+      "optional": true
+    },
+    {
+      "slug": "microphone",
+      "label": "Microphone",
+      "optional": false
+    },
+    {
+      "slug": "prepared-performance",
+      "label": "Prepared performance",
+      "optional": false
+    }
+  ],
+  "pc-gaming": [
+    {
+      "slug": "game-titles-installed",
+      "label": "Game titles installed",
+      "optional": false
+    },
+    {
+      "slug": "gaming-computer",
+      "label": "Gaming computer",
+      "optional": false
+    },
+    {
+      "slug": "gaming-keyboard",
+      "label": "Gaming keyboard",
+      "optional": false
+    },
+    {
+      "slug": "gaming-mouse",
+      "label": "Gaming mouse",
+      "optional": false
+    }
+  ],
+  "photography": [
+    {
+      "slug": "camera",
+      "label": "Camera",
+      "optional": false
+    },
+    {
+      "slug": "computer-for-editing",
+      "label": "Computer for editing",
+      "optional": false
+    },
+    {
+      "slug": "photography-knowledge",
+      "label": "Photography knowledge",
+      "optional": false
+    },
+    {
+      "slug": "storage-sd-card",
+      "label": "Storage (SD card)",
+      "optional": false
+    }
+  ],
+  "polo": [
+    {
+      "slug": "horse",
+      "label": "Horse",
+      "optional": false
+    },
+    {
+      "slug": "helmet",
+      "label": "Helmet",
+      "optional": false
+    },
+    {
+      "slug": "polo-ball",
+      "label": "Polo ball",
+      "optional": false
+    },
+    {
+      "slug": "polo-stick",
+      "label": "Polo stick",
+      "optional": false
+    }
+  ],
+  "potluck": [
+    {
+      "slug": "cooler",
+      "label": "Cooler",
+      "optional": true
+    },
+    {
+      "slug": "dietary-info",
+      "label": "Dietary info",
+      "optional": false
+    },
+    {
+      "slug": "food-dish-to-share",
+      "label": "Food dish to share",
+      "optional": false
+    },
+    {
+      "slug": "serving-utensils",
+      "label": "Serving utensils",
+      "optional": false
+    }
+  ],
+  "production": [
+    {
+      "slug": "daw-software",
+      "label": "DAW software",
+      "optional": false
+    },
+    {
+      "slug": "microphone",
+      "label": "Microphone",
+      "optional": false
+    },
+    {
+      "slug": "studio-headphones",
+      "label": "Studio headphones",
+      "optional": false
+    },
+    {
+      "slug": "studio-monitors",
+      "label": "Studio monitors",
+      "optional": false
+    }
+  ],
+  "retro-gaming": [
+    {
+      "slug": "crt-modern-tv",
+      "label": "CRT/modern TV",
+      "optional": false
+    },
+    {
+      "slug": "controller",
+      "label": "Controller",
+      "optional": false
+    },
+    {
+      "slug": "game-cartridges",
+      "label": "Game cartridges",
+      "optional": false
+    },
+    {
+      "slug": "retro-console-nes-snes",
+      "label": "Retro console (NES/SNES)",
+      "optional": false
+    }
+  ],
+  "robotics": [
+    {
+      "slug": "electronics-knowledge",
+      "label": "Electronics knowledge",
+      "optional": false
+    },
+    {
+      "slug": "programming-computer",
+      "label": "Programming computer",
+      "optional": false
+    },
+    {
+      "slug": "robot-kit",
+      "label": "Robot kit",
+      "optional": false
+    },
+    {
+      "slug": "tools-components",
+      "label": "Tools & components",
+      "optional": false
+    }
+  ],
+  "rock-climbing": [
+    {
+      "slug": "climbing-rope",
+      "label": "Climbing rope",
+      "optional": false
+    },
+    {
+      "slug": "climbing-shoes",
+      "label": "Climbing shoes",
+      "optional": false
+    },
+    {
+      "slug": "harness-carabiners",
+      "label": "Harness & carabiners",
+      "optional": false
+    },
+    {
+      "slug": "helmet",
+      "label": "Helmet",
+      "optional": false
+    }
+  ],
+  "rowing": [
+    {
+      "slug": "rowing-boat",
+      "label": "Rowing boat",
+      "optional": false
+    },
+    {
+      "slug": "upper-body-strength",
+      "label": "Upper body strength",
+      "optional": false
+    },
+    {
+      "slug": "water-shoes",
+      "label": "Water shoes",
+      "optional": false
+    },
+    {
+      "slug": "rowing-oars",
+      "label": "Rowing oars",
+      "optional": false
+    }
+  ],
+  "rugby": [
+    {
+      "slug": "protective-pads",
+      "label": "Protective pads",
+      "optional": false
+    },
+    {
+      "slug": "rugby-ball",
+      "label": "Rugby ball",
+      "optional": false
+    },
+    {
+      "slug": "rugby-boots",
+      "label": "Rugby boots",
+      "optional": false
+    },
+    {
+      "slug": "rugby-jersey",
+      "label": "Rugby jersey",
+      "optional": false
+    }
+  ],
+  "running": [
+    {
+      "slug": "running-shoes",
+      "label": "Running shoes",
+      "optional": false
+    },
+    {
+      "slug": "running-attire",
+      "label": "Running attire",
+      "optional": false
+    },
+    {
+      "slug": "water-bottle",
+      "label": "Water bottle",
+      "optional": false
+    },
+    {
+      "slug": "running-app-tracker",
+      "label": "Running app/tracker",
+      "optional": false
+    }
+  ],
+  "shooting": [
+    {
+      "slug": "air-gun",
+      "label": "Air gun",
+      "optional": false
+    },
+    {
+      "slug": "ear-protection",
+      "label": "Ear protection",
+      "optional": false
+    },
+    {
+      "slug": "safety-glasses",
+      "label": "Safety glasses",
+      "optional": false
+    },
+    {
+      "slug": "target-range",
+      "label": "Target range",
+      "optional": false
+    }
+  ],
+  "shot-put": [
+    {
+      "slug": "shot-put-ball",
+      "label": "Shot put ball",
+      "optional": false
+    },
+    {
+      "slug": "throwing-circle",
+      "label": "Throwing circle",
+      "optional": false
+    },
+    {
+      "slug": "throwing-shoes",
+      "label": "Throwing shoes",
+      "optional": false
+    },
+    {
+      "slug": "upper-body-strength",
+      "label": "Upper body strength",
+      "optional": false
+    }
+  ],
+  "singing": [
+    {
+      "slug": "microphone",
+      "label": "Microphone",
+      "optional": false
+    },
+    {
+      "slug": "pitch-control",
+      "label": "Pitch control",
+      "optional": false
+    },
+    {
+      "slug": "speaker-system",
+      "label": "Speaker system",
+      "optional": false
+    },
+    {
+      "slug": "vocal-knowledge",
+      "label": "Vocal knowledge",
+      "optional": false
+    }
+  ],
+  "skateboarding": [
+    {
+      "slug": "skateboard",
+      "label": "Skateboard",
+      "optional": false
+    },
+    {
+      "slug": "skateboard-shoes",
+      "label": "Skateboard shoes",
+      "optional": false
+    },
+    {
+      "slug": "protective-pads",
+      "label": "Protective pads",
+      "optional": false
+    },
+    {
+      "slug": "helmet",
+      "label": "Helmet",
+      "optional": false
+    }
+  ],
+  "skating": [
+    {
+      "slug": "ice-skates",
+      "label": "Ice skates",
+      "optional": false
+    },
+    {
+      "slug": "gloves",
+      "label": "Gloves",
+      "optional": false
+    },
+    {
+      "slug": "protective-pads",
+      "label": "Protective pads",
+      "optional": false
+    },
+    {
+      "slug": "helmet",
+      "label": "Helmet",
+      "optional": false
+    }
+  ],
+  "snooker": [
+    {
+      "slug": "chalk",
+      "label": "Chalk",
+      "optional": false
+    },
+    {
+      "slug": "cue-stick",
+      "label": "Cue stick",
+      "optional": false
+    }
+  ],
+  "softball": [
+    {
+      "slug": "softball",
+      "label": "Softball",
+      "optional": false
+    },
+    {
+      "slug": "shoes",
+      "label": "Shoes",
+      "optional": false
+    },
+    {
+      "slug": "softball-bat",
+      "label": "Softball bat",
+      "optional": false
+    },
+    {
+      "slug": "softball-glove",
+      "label": "Softball glove",
+      "optional": false
+    }
+  ],
+  "squash": [
+    {
+      "slug": "squash-racket",
+      "label": "Squash racket",
+      "optional": false
+    },
+    {
+      "slug": "eye-protection",
+      "label": "Eye protection",
+      "optional": false
+    },
+    {
+      "slug": "court-shoes",
+      "label": "Court shoes",
+      "optional": false
+    },
+    {
+      "slug": "squash-ball",
+      "label": "Squash ball",
+      "optional": false
+    }
+  ],
+  "surfing": [
+    {
+      "slug": "beach-location",
+      "label": "Beach location",
+      "optional": false
+    },
+    {
+      "slug": "surfboard",
+      "label": "Surfboard",
+      "optional": false
+    },
+    {
+      "slug": "swimming-ability",
+      "label": "Swimming ability",
+      "optional": false
+    },
+    {
+      "slug": "wetsuit",
+      "label": "Wetsuit",
+      "optional": true
+    }
+  ],
+  "swimming": [
+    {
+      "slug": "swimsuit",
+      "label": "Swimsuit",
+      "optional": false
+    },
+    {
+      "slug": "towel",
+      "label": "Towel",
+      "optional": false
+    },
+    {
+      "slug": "goggles",
+      "label": "Goggles",
+      "optional": false
+    }
+  ],
+  "table-tennis": [
+    {
+      "slug": "table-tennis-ball",
+      "label": "Table tennis ball",
+      "optional": false
+    },
+    {
+      "slug": "table-tennis-racket",
+      "label": "Table tennis racket",
+      "optional": false
+    },
+    {
+      "slug": "table-tennis-shoes",
+      "label": "Table tennis shoes",
+      "optional": false
+    },
+    {
+      "slug": "water-bottle",
+      "label": "Water bottle",
+      "optional": false
+    }
+  ],
+  "tug-of-war": [
+    {
+      "slug": "rope",
+      "label": "Rope",
+      "optional": false
+    },
+    {
+      "slug": "team-jersey",
+      "label": "Team jersey",
+      "optional": false
+    },
+    {
+      "slug": "team-strength",
+      "label": "Team strength",
+      "optional": false
+    },
+    {
+      "slug": "athletic-shoes",
+      "label": "Athletic shoes",
+      "optional": false
+    }
+  ],
+  "tennis": [
+    {
+      "slug": "tennis-ball",
+      "label": "Tennis ball",
+      "optional": false
+    },
+    {
+      "slug": "tennis-outfit",
+      "label": "Tennis outfit",
+      "optional": false
+    },
+    {
+      "slug": "tennis-racket",
+      "label": "Tennis racket",
+      "optional": false
+    },
+    {
+      "slug": "tennis-shoes",
+      "label": "Tennis shoes",
+      "optional": false
+    }
+  ],
+  "volleyball": [
+    {
+      "slug": "jersey",
+      "label": "Jersey",
+      "optional": false
+    },
+    {
+      "slug": "volley-ball-shoes",
+      "label": "Volley ball shoes",
+      "optional": false
+    },
+    {
+      "slug": "volleyball",
+      "label": "Volleyball",
+      "optional": false
+    }
+  ],
+  "volunteering": [
+    {
+      "slug": "gloves",
+      "label": "Gloves",
+      "optional": true
+    },
+    {
+      "slug": "physical-capability",
+      "label": "Physical capability",
+      "optional": false
+    },
+    {
+      "slug": "task-knowledge",
+      "label": "Task knowledge",
+      "optional": false
+    },
+    {
+      "slug": "volunteer-attire",
+      "label": "Volunteer attire",
+      "optional": false
+    }
+  ],
+  "vr-gaming": [
+    {
+      "slug": "high-end-pc-for-pcvr",
+      "label": "High-end PC (for PCVR)",
+      "optional": false
+    },
+    {
+      "slug": "motion-controllers",
+      "label": "Motion controllers",
+      "optional": false
+    },
+    {
+      "slug": "vr-games",
+      "label": "VR games",
+      "optional": false
+    },
+    {
+      "slug": "vr-headset",
+      "label": "VR headset",
+      "optional": false
+    }
+  ],
+  "web-dev": [
+    {
+      "slug": "code-editor",
+      "label": "Code editor",
+      "optional": false
+    },
+    {
+      "slug": "computer",
+      "label": "Computer",
+      "optional": false
+    },
+    {
+      "slug": "html-css-javascript-knowledge",
+      "label": "HTML/CSS/JavaScript knowledge",
+      "optional": false
+    },
+    {
+      "slug": "internet-connection",
+      "label": "Internet connection",
+      "optional": false
+    }
+  ],
+  "wine-tasting": [
+    {
+      "slug": "cheese-charcuterie",
+      "label": "Cheese/charcuterie",
+      "optional": false
+    },
+    {
+      "slug": "tasting-notes",
+      "label": "Tasting notes",
+      "optional": false
+    },
+    {
+      "slug": "wine-glasses",
+      "label": "Wine glasses",
+      "optional": false
+    },
+    {
+      "slug": "wine-selection",
+      "label": "Wine selection",
+      "optional": false
+    }
+  ],
+  "wrestling": [
+    {
+      "slug": "wrestling-mat",
+      "label": "Wrestling mat",
+      "optional": false
+    },
+    {
+      "slug": "wrestling-singlet",
+      "label": "Wrestling singlet",
+      "optional": false
+    },
+    {
+      "slug": "jersey",
+      "label": "Jersey",
+      "optional": false
+    },
+    {
+      "slug": "protectors",
+      "label": "Protectors",
+      "optional": false
+    }
+  ]
+}
